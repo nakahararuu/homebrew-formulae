@@ -13,21 +13,21 @@ class Pup < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/DataDog/pup/releases/download/v3.0.1/pup_3.0.1_Darwin_arm64.tar.gz"
-      sha256 "4694a0080e6b18805bd6616fc349f0463becd4be84d6c2c7b197e9e3cda24906"
+      url "https://github.com/DataDog/pup/releases/download/v3.0.3/pup_3.0.3_Darwin_arm64.tar.gz"
+      sha256 "b60a92f2c033a8f3904dda1a8ae3593f6d2f9cb7bfd73a0609f952cd560b1e05"
     else
-      url "https://github.com/DataDog/pup/releases/download/v3.0.1/pup_3.0.1_Darwin_x86_64.tar.gz"
-      sha256 "81251f6bf0641396c9172ce586c1fe5b0c7425bd773d44a3061cde6a6d3a5bda"
+      url "https://github.com/DataDog/pup/releases/download/v3.0.3/pup_3.0.3_Darwin_x86_64.tar.gz"
+      sha256 "626c73825e867fe983dc5027433de23829352658fc1f06da4fa5af3d7498fe3d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/DataDog/pup/releases/download/v3.0.1/pup_3.0.1_Linux_arm64.tar.gz"
-      sha256 "1474c9d6ba3bf66dfd4ffcc3f155da39177f728439e85577bea98a6243421270"
+      url "https://github.com/DataDog/pup/releases/download/v3.0.3/pup_3.0.3_Linux_arm64.tar.gz"
+      sha256 "bcf211a9beee7c2df8374fb46d47f7747e06f1a42716e0f1ab86ad79346b126f"
     else
-      url "https://github.com/DataDog/pup/releases/download/v3.0.1/pup_3.0.1_Linux_x86_64.tar.gz"
-      sha256 "813c7e4dec8b9934a7cbbfdc31f7204660fcb30e7609029614b74696a51b554f"
+      url "https://github.com/DataDog/pup/releases/download/v3.0.3/pup_3.0.3_Linux_x86_64.tar.gz"
+      sha256 "ff84ef2b30171930877d0039c68c49a820855fd911d4364287320f192a33c174"
     end
   end
 
